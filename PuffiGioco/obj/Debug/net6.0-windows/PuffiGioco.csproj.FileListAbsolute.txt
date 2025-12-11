@@ -1,0 +1,17 @@
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\bin\Debug\net6.0-windows\PuffiGioco.exe
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\bin\Debug\net6.0-windows\PuffiGioco.deps.json
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\bin\Debug\net6.0-windows\PuffiGioco.runtimeconfig.json
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\bin\Debug\net6.0-windows\PuffiGioco.dll
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\bin\Debug\net6.0-windows\PuffiGioco.pdb
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.csproj.AssemblyReference.cache
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.Form1.resources
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.csproj.GenerateResource.cache
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.AssemblyInfoInputs.cache
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.AssemblyInfo.cs
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.csproj.CoreCompileInputs.cache
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.dll
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\refint\PuffiGioco.dll
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.pdb
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\PuffiGioco.genruntimeconfig.cache
+C:\Users\10934181\source\repos\PuffiGioco\PuffiGioco\obj\Debug\net6.0-windows\ref\PuffiGioco.dll
